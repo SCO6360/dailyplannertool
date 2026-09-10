@@ -1,2 +1,2 @@
 # dailyplannertool
-Fund side project to help with daily planning
+Fun side project to help with daily planning
